@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0" version="29.2.7">
+  <diagram id="usecase" name="UseCaseDiagram">
+    <mxGraphModel dx="1418" dy="792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="subsystem" parent="1" style="rounded=1;strokeWidth=2;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="630" width="440" x="260" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Melihat Profil Lab" vertex="1">
+          <mxGeometry height="53.307692307692314" width="191.30434782608697" x="38.2608695652174" y="38.769230769230774" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Melihat Daftar Anggota" vertex="1">
+          <mxGeometry height="53.307692307692314" width="191.30434782608697" x="38.2608695652174" y="116.30769230769232" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Melihat Berita &amp; Agenda" vertex="1">
+          <mxGeometry height="53.307692307692314" width="181.73913043478262" x="38.2608695652174" y="193.84615384615384" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Melihat Jurnal" vertex="1">
+          <mxGeometry height="53.307692307692314" width="172.17391304347828" x="38.2608695652174" y="271.3846153846154" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Melihat Kolaborasi" vertex="1">
+          <mxGeometry height="53.307692307692314" width="191.30434782608697" x="38.2608695652174" y="348.92307692307696" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Melihat Produk/Projek Lab" vertex="1">
+          <mxGeometry height="53.307692307692314" width="181.73913043478262" x="38.2608695652174" y="426.4615384615385" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Login Admin" vertex="1">
+          <mxGeometry height="53.307692307692314" width="172.17391304347828" x="248.69565217391306" y="38.769230769230774" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Kelola Anggota (CRUD)" vertex="1">
+          <mxGeometry height="53.307692307692314" width="172.58297872340427" x="248.69361702127657" y="116.30769230769232" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Kelola Berita (CRUD)" vertex="1">
+          <mxGeometry height="53.307692307692314" width="181.94468085106382" x="248.69361702127657" y="193.84615384615384" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Kelola Jurnal (CRUD)" vertex="1">
+          <mxGeometry height="53.307692307692314" width="172.58297872340427" x="248.69361702127657" y="271.3846153846154" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Kelola Kolaborasi (CRUD)" vertex="1">
+          <mxGeometry height="53.307692307692314" width="172.58297872340427" x="248.69361702127657" y="348.92307692307696" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" parent="subsystem" style="ellipse;whiteSpace=wrap;html=1;" value="Kelola Projek/Produk (CRUD)" vertex="1">
+          <mxGeometry height="53.307692307692314" width="181.73913043478262" x="253.47826086956528" y="436.1538461538462" as="geometry" />
+        </mxCell>
+        <mxCell id="QWYcO_wnzeuW7L-bDUVP-1" parent="subsystem" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Website Lab Sistem Cerdas" vertex="1">
+          <mxGeometry height="31.5" width="220" x="110" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Pengunjung Website" vertex="1">
+          <mxGeometry height="130" width="70" x="110" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;" value="Admin Lab SC" vertex="1">
+          <mxGeometry height="130" width="70" x="760" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" edge="1" parent="1" source="user" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" edge="1" parent="1" source="user" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" edge="1" parent="1" source="user" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" edge="1" parent="1" source="user" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" edge="1" parent="1" source="user" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" edge="1" parent="1" source="user" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="admin" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="admin" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="admin" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="admin" target="uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="admin" target="uc11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="admin" target="uc12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
